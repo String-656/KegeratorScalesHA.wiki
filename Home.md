@@ -20,7 +20,9 @@ This video is another way of creating something similar, however it's only the k
 [DIY Scales](https://youtu.be/QF1B8yD9jy4?t=497)
 
 I used USB cables and built a break out board for the 5 USBs 
+
 [USB cable](https://www.amazon.com.au/Astrotek-USB-2-0-Transparent-cable/dp/B00J8LVS6C/ref=sr_1_16?crid=3JVPUPEZHPO3V&keywords=usb+a+cable+type+A+to+type+A&qid=1707481261&sprefix=usb+a+cable+type+a+to+type%2Caps%2C341&sr=8-16})
+
 [USB Sockets](https://www.amazon.com.au/Female-Socket-Breakout-Computer-Breadboard/dp/B0CJ8HZGGS/ref=sr_1_4?keywords=usb+breakout+board&qid=1707481090&sr=8-4-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1)
 
 
