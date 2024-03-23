@@ -27,8 +27,11 @@ I used USB cables and built a break out board for the 5 USBs
 
 
 ## Temperature Probes
+These connect back to the Arduino, then sent via MQTT. How to guide here
+[How to guide](https://lastminuteengineers.com/ds18b20-arduino-tutorial/)
 
-[Temp Probed](https://www.amazon.com.au/GoldenTrading-DS18B20-Temperature-Thermometer-Waterproof/dp/B01FH62A72)
+### Parts
+[Temp Probes](https://www.amazon.com.au/GoldenTrading-DS18B20-Temperature-Thermometer-Waterproof/dp/B01FH62A72)
 
 ## Kegerator Controller
 I used an Arduino Uni Wifi Rev2 Controller. This reports back to home assistant via 
